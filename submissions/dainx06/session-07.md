@@ -3,7 +3,7 @@
 * Student: Nguyen Xuan Dai
 * GitHub: [@dainx06](https://github.com/dainx06)
 * Submitted: 2026-11-30
-* Commit: 
+* Commit: [S07] add devlog - @dainx06
 
 ## 1. Summary
 * **Thiết lập ví Testnet**: Cài đặt tiện ích ví **Eternl**, cấu hình mạng thử nghiệm **Cardano Pre-Production (Preprod)**, sao lưu Seed Phrase và tạo địa chỉ nhận tài sản (`addr_test1...`).
